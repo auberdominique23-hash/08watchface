@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "979836844404",
+    "restype": "watchface",
+    "name": "Ø8",
+    "description": "表盘特点\n\n·极简描边息屏\n\n·两种配色\n\n·组件可跳转\n\n·独特工业风设计\n\n#一次购买多次更新",
+    "preview": [
+      "media/1000020858.png",
+      "media/1000020854.png",
+      "media/1000020853.png"
+    ],
+    "icon": "media/1000020856.png",
+    "cover": "media/1000020855.png",
+    "author": [
+      {
+        "name": "AuberDominique",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Ø8.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Ø8.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
